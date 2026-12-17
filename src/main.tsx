@@ -30,7 +30,7 @@ const ParamEditor: React.FC<Props> = ({ params, model }) => {
       acc[param.paramId] = param.value;
       return acc;
     }, {} as { [key: number]: string })
-  ); // { paramId: value } ->  {1: 'повседневное', 2: 'макси'}
+  ); // { paramId: value } ->  {1: 'casual', 2: 'maxi'}
 
   const handleChange = (
     paramId: number,
@@ -53,7 +53,7 @@ const ParamEditor: React.FC<Props> = ({ params, model }) => {
 
   return (
     <div>
-      <h1>Редактор параметров</h1>
+      <h1>Parameter editor</h1>
       <form>
         {params.map((param) => (
           <div key={param.id} className="container">
@@ -68,20 +68,20 @@ const ParamEditor: React.FC<Props> = ({ params, model }) => {
           </div>
         ))}
       </form>
-      <button onClick={() => console.log(getModel())}>Посмотреть Модель</button>
+      <button onClick={() => console.log(getModel())}>Log model</button>
     </div>
   );
 };
 
 const params: Param[] = [
-  { id: 1, name: "Назначение", type: "string" },
-  { id: 2, name: "Длина", type: "string" },
+  { id: 1, name: "Purpose", type: "string" },
+  { id: 2, name: "Length", type: "string" },
 ];
 
 const model: Model = {
   paramValues: [
-    { paramId: 1, value: "повседневное" },
-    { paramId: 2, value: "макси" },
+    { paramId: 1, value: "casual" },
+    { paramId: 2, value: "maxi" },
   ],
 };
 

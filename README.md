@@ -1,37 +1,24 @@
-**Данный проект является частью тестового задания.**
+# Parameter Editor
 
-## Описание задачи
+A small React + TypeScript component from a take-home assignment (2025): an editor
+for a product's parameters, where each parameter is rendered as an input and
+`getModel()` returns the current values.
 
-Реализован редактор параметров на React. Значения параметров отображаются в полях ввода и обновляются в реальном времени. Метод getModel() возвращает актуальную модель.
+## What it does
 
-## Реализовано
+- Renders one input per parameter from `params[]`
+- Pre-fills values from `model.paramValues[]`
+- Keeps the model in sync as the user types
+- `getModel()` returns the updated model in the same shape it received
 
-• Динамическое отображение параметров из params[]
+The whole solution is in `src/main.tsx`, as the assignment asked for a single file.
 
-• Автозаполнение значений из model.paramValues[]
-
-• Редактирование в реальном времени
-
-• Метод getModel() для получения обновлённой модели
-
-• Реализация на React + TypeScript в одном файле **main.tsx**
-
-## Запуск
-
-1. Установить зависимости:
-
-```bash
-    npm install
-```
-
-2.  Запустить сервер:
+## Getting started
 
 ```sh
-npm run dev
+npm install
+npm run dev        # http://localhost:5173
 ```
 
-3.  Открыть http://localhost:5173 в браузере
-
-## Использование
-
-Редактировать параметры и нажать “Посмотреть Модель”. Обновлённые данные появятся в консоли.
+Edit the values and press **Log model**: the updated model appears in the browser
+console.
